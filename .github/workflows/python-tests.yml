@@ -20,5 +20,6 @@ jobs:
           pip install pytest
           
       - name: Run tests
-        run: pytest -v --ignore=0
-  
+        - name: Run tests
+        run: pytest -v --ignore=0 --ignore=longer.py --ignore=run.py
+        
